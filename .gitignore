@@ -1,0 +1,32 @@
+📌 Mẫu .gitignore chuẩn cho C#
+
+GitHub đã có sẵn template: VisualStudio.gitignore
+.
+
+Ví dụ rút gọn:
+
+# Build
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.rsuser
+
+# Rider / JetBrains
+.idea/
+
+# VS Code
+.vscode/
+
+# Cache
+*.log
+*.cache
+
+# System files
+Thumbs.db
+.DS_Store
